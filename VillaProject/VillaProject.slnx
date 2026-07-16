@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="VillaClient/VillaClient.csproj" />
+  <Project Path="VillaProject/VillaProject.csproj" />
+</Solution>

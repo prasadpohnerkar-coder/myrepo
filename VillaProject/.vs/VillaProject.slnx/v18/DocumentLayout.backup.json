@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Sourcecode\\VillaProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FEEA1BE4-8E8C-ABDD-A6D0-5EA4D19B1C24}|VillaClient\\VillaClient.csproj|d:\\sourcecode\\villaproject\\villaclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEEA1BE4-8E8C-ABDD-A6D0-5EA4D19B1C24}|VillaClient\\VillaClient.csproj|solutionrelative:villaclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEEA1BE4-8E8C-ABDD-A6D0-5EA4D19B1C24}|VillaClient\\VillaClient.csproj|d:\\sourcecode\\villaproject\\villaclient\\villa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEEA1BE4-8E8C-ABDD-A6D0-5EA4D19B1C24}|VillaClient\\VillaClient.csproj|solutionrelative:villaclient\\villa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0F567A8-DBBB-0DE1-9272-C6EECDE490D5}|VillaProject\\VillaProject.csproj|d:\\sourcecode\\villaproject\\villaproject\\controllers\\villaapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0F567A8-DBBB-0DE1-9272-C6EECDE490D5}|VillaProject\\VillaProject.csproj|solutionrelative:villaproject\\controllers\\villaapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0F567A8-DBBB-0DE1-9272-C6EECDE490D5}|VillaProject\\VillaProject.csproj|d:\\sourcecode\\villaproject\\villaproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0F567A8-DBBB-0DE1-9272-C6EECDE490D5}|VillaProject\\VillaProject.csproj|solutionrelative:villaproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VillaAPIController.cs",
+              "DocumentMoniker": "D:\\Sourcecode\\VillaProject\\VillaProject\\Controllers\\VillaAPIController.cs",
+              "RelativeDocumentMoniker": "VillaProject\\Controllers\\VillaAPIController.cs",
+              "ToolTip": "D:\\Sourcecode\\VillaProject\\VillaProject\\Controllers\\VillaAPIController.cs",
+              "RelativeToolTip": "VillaProject\\Controllers\\VillaAPIController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-15T11:24:00.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Sourcecode\\VillaProject\\VillaProject\\Program.cs",
+              "RelativeDocumentMoniker": "VillaProject\\Program.cs",
+              "ToolTip": "D:\\Sourcecode\\VillaProject\\VillaProject\\Program.cs",
+              "RelativeToolTip": "VillaProject\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T11:25:41.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Villa.cs",
+              "DocumentMoniker": "D:\\Sourcecode\\VillaProject\\VillaClient\\Villa.cs",
+              "RelativeDocumentMoniker": "VillaClient\\Villa.cs",
+              "ToolTip": "D:\\Sourcecode\\VillaProject\\VillaClient\\Villa.cs",
+              "RelativeToolTip": "VillaClient\\Villa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-12T10:43:09.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Sourcecode\\VillaProject\\VillaClient\\Program.cs",
+              "RelativeDocumentMoniker": "VillaClient\\Program.cs",
+              "ToolTip": "D:\\Sourcecode\\VillaProject\\VillaClient\\Program.cs",
+              "RelativeToolTip": "VillaClient\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-11T14:10:25.355Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
