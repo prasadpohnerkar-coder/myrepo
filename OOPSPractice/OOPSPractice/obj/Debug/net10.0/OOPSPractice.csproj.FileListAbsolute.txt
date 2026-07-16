@@ -1,0 +1,14 @@
+D:\Sourcecode\OOPSPractice\OOPSPractice\bin\Debug\net10.0\OOPSPractice.exe
+D:\Sourcecode\OOPSPractice\OOPSPractice\bin\Debug\net10.0\OOPSPractice.deps.json
+D:\Sourcecode\OOPSPractice\OOPSPractice\bin\Debug\net10.0\OOPSPractice.runtimeconfig.json
+D:\Sourcecode\OOPSPractice\OOPSPractice\bin\Debug\net10.0\OOPSPractice.dll
+D:\Sourcecode\OOPSPractice\OOPSPractice\bin\Debug\net10.0\OOPSPractice.pdb
+D:\Sourcecode\OOPSPractice\OOPSPractice\obj\Debug\net10.0\OOPSPractice.GeneratedMSBuildEditorConfig.editorconfig
+D:\Sourcecode\OOPSPractice\OOPSPractice\obj\Debug\net10.0\OOPSPractice.AssemblyInfoInputs.cache
+D:\Sourcecode\OOPSPractice\OOPSPractice\obj\Debug\net10.0\OOPSPractice.AssemblyInfo.cs
+D:\Sourcecode\OOPSPractice\OOPSPractice\obj\Debug\net10.0\OOPSPractice.csproj.CoreCompileInputs.cache
+D:\Sourcecode\OOPSPractice\OOPSPractice\obj\Debug\net10.0\OOPSPractice.dll
+D:\Sourcecode\OOPSPractice\OOPSPractice\obj\Debug\net10.0\refint\OOPSPractice.dll
+D:\Sourcecode\OOPSPractice\OOPSPractice\obj\Debug\net10.0\OOPSPractice.pdb
+D:\Sourcecode\OOPSPractice\OOPSPractice\obj\Debug\net10.0\OOPSPractice.genruntimeconfig.cache
+D:\Sourcecode\OOPSPractice\OOPSPractice\obj\Debug\net10.0\ref\OOPSPractice.dll

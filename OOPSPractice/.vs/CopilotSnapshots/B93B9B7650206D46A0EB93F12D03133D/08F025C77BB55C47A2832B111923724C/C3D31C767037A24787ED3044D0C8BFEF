@@ -1,0 +1,25 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace FactoryPatternExample
+{
+    interface IAnimal
+    {
+        IShout CreateAnimal(string animalType);
+    }
+    public class AnimalFactory : IAnimal
+    {
+       public IShout CreateAnimal(string animaltype) {
+
+            switch (animaltype)
+            {
+                case 'Lion': return new Lion();break;
+                case 'Tiger': return new Tiger();break;
+                case 'Monkey': return new Monkey();break;
+                case 'Cat': return new Cat();                  
+            }
+           
+        }
+    }
+}
